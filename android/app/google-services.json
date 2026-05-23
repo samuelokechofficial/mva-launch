@@ -1,0 +1,69 @@
+{
+  "project_info": {
+    "project_number": "1016188442061",
+    "firebase_url": "https://turnapp-cf852.firebaseio.com",
+    "project_id": "turnapp-cf852",
+    "storage_bucket": "turnapp-cf852.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1016188442061:android:aa943c7b65e9c9aae96084",
+        "android_client_info": {
+          "package_name": "com.barika.barikafoods"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1016188442061-d69qfr6992ai944duuv9pp43jvmto86i.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAEkOeXZYFJT0tyZi7_IUtBc_3VfK08mbA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1016188442061-d69qfr6992ai944duuv9pp43jvmto86i.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1016188442061:android:baa633b9787aee42e96084",
+        "android_client_info": {
+          "package_name": "com.goola.shoppingapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1016188442061-d69qfr6992ai944duuv9pp43jvmto86i.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAEkOeXZYFJT0tyZi7_IUtBc_3VfK08mbA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1016188442061-d69qfr6992ai944duuv9pp43jvmto86i.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
